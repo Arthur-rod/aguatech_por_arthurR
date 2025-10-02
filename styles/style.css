@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    background: #000 url('../assets/imgs/bg-jelly-fish-para_outras_pags.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/*        tela de login e cadastro     */.login {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-login {
+    background-color: #dbdbdb;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    text-align: center;
+    width: 100%;
+}
+
+.card-login h2 {
+    color: hsl(340, 100%, 50%);
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.card-cadastro{
+    background-color: #dbdbdb;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    text-align: center;
+    width: 100%;    
+}
+
+.card-cadastro h2{
+    color: hsl(340, 100%, 50%);
+    font-size: 35px;
+    margin-bottom: 25px;    
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 6px;
+    width: 600px;
+}
+
+.campo span {
+    font-weight: bold;
+    font-size: 14px;
+    color: hsl(340, 100%, 50%);
+}
+
+.campo input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #00cfff;
+    outline: none;
+}
+
+.campo input::placeholder{
+    text-align: center;
+}
+
+.campo input:focus {
+    border-color: hsl(340, 100%, 50%);
+}
+
+.botao {
+    background-color: hsl(340, 100%, 50%);
+    border: none;
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 150px;
+    align-self: center;
+    margin-top: 15px;
+}
+
+/*          tela inicial e simulador           */
+
+
+/* Perdi o código feito na aula, então fiz outro eu mesmo olhando a foto que está na apresentação passada no dia da aula */
+.header {
+    background-color: #000; 
+    border-bottom: 2px solid #00cfff;
+}
+
+.header .container {
+    margin: 0 auto;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+}
+
+.header .titulo {
+    color: #00cfff;
+    font-size: 28px;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+}
+
+.navbar li {
+    margin: 40px;
+    color: hsl(41, 100%, 50%);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: hsl(41, 100%, 50%);
+}
+
+.navbar .agora a {
+    font-weight: bold;
+    color: hsl(41, 100%, 50%);
+}
+
+.banner {
+    width: 100%;
+    height: 90.5vh;
+    background: url('../assets/imgs/bg-jelly-fish-para-home.png') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner .container {
+    max-width: 800px;
+}
+
+.banner p {
+    color: #fff;
+    font-size: 50px;
+    width: 40%;
+    justify-self: flex-start;
+    text-align: left;
+    margin-left: 8%;
+
+}
+
+.banner p span {
+    font-weight: bolder;
+}
+
+.social {
+    background-color: #dbdbdb;
+    padding: 60px 20px;
+}
+
+.social .container {
+    margin: 0 auto;
+}
+
+.boxes {
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.box {
+    flex: 1;
+    max-width: 300px;
+    padding: 20px;
+}
+
+.box img {
+
+    width: 150px;
+    margin-bottom: 15px;
+}
+
+.box h4 {
+    color: hsl(340, 100%, 50%);
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bolder;
+}
+
+.box p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.simulador {
+    flex: 1;
+    background-image: url("../assets/imgs/bg-jelly-fish-para_outras_pags.png");
+    padding: 60px 20px;
+}
+
+.simulador .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #dbdbdb; 
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.simulador h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: hsl(340, 100%, 50%);
+}
+
+.simulador p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.footer {
+    background-color: #00cfff;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+    height: 150px;
+}
+
+.footer .version {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    opacity: 0.8;
+}
